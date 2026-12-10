@@ -18,7 +18,7 @@
   "vars": {
     "COGNITO_REGION": "us-east-1",
     "COGNITO_POOL_ID": "us-east-1_xmt1rEukj",
-    "COGNITO_CLIENT_IDS": "__COGNITO_CLIENT_ID__"
+    "COGNITO_CLIENT_IDS": "dnfqtf29u8laimvmm2hee6h6p"
   },
   "observability": { "enabled": true }
 }

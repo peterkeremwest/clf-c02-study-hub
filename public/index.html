@@ -618,7 +618,7 @@ let S={v:1,qs:{},hist:[],flags:{},fc:{},upd:0};
 try{const x=JSON.parse(localStorage.getItem(LS));if(x&&x.v===1)S=Object.assign(S,x);}catch(e){}
 /* ===== Cloud sync: Cognito sign-in + Cloudflare D1 via /api/progress ===== */
 // Public identifiers (not secrets). CLIENT_ID is the study app's own app client in the Forge user pool.
-const COGNITO={region:"us-east-1",userPoolId:"us-east-1_xmt1rEukj",clientId:"__COGNITO_CLIENT_ID__"};
+const COGNITO={region:"us-east-1",userPoolId:"us-east-1_xmt1rEukj",clientId:"dnfqtf29u8laimvmm2hee6h6p"};
 const AUTHK="clf-auth-v1";
 let AUTH=null;try{AUTH=JSON.parse(localStorage.getItem(AUTHK));}catch(e){}
 let saveT=null,writing=false,pending=false,syncing=false;
