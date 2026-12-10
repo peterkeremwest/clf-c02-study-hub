@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "clf-c02-study-hub",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "clf-study-db",
+      "database_id": "605e0663-ed4e-4197-a054-deb7e85b667f"
+    }
+  ],
+  "vars": {
+    "COGNITO_REGION": "us-east-1",
+    "COGNITO_POOL_ID": "us-east-1_xmt1rEukj",
+    "COGNITO_CLIENT_IDS": "__COGNITO_CLIENT_ID__"
+  },
+  "observability": { "enabled": true }
+}
